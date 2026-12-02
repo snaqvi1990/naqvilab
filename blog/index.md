@@ -7,11 +7,10 @@ nav:
 
 # {% include icon.html icon="fa-solid fa-users" %}Join us
 
-Scroll down for more information if interested in working on exciting questions at the interface of gene regulation, human genetics, computational modeling, and developmental biology. Please don't hesitate to <a href="mailto:sahin.naqvi@childrens.harvard.edu">email Sahin</a>  with further questions.
+Scroll down for more information if interested in working on exciting questions at the interface of gene regulation, human genetics, computational modeling, and developmental biology. Please don't hesitate to <a href="mailto:sahin.naqvi@childrens.harvard.edu">email Sahin</a>  with further questions. Due to substantial recent increases in the volume of inquiries, we may not reply to emails that appear fully AI-generated.
 <br> 
 <br>
-We are seeking to build a welcoming, inclusive, and intellectually engaging environment for training and mentoring. Accordingly, we welcome scientists with a broad range of interests and expertise, including both experimental and computational biology. No particular experience is required! 
-
+We are seeking to build a welcoming, inclusive, and intellectually engaging environment for training and mentoring. Accordingly, we welcome scientists with a broad range of interests and expertise, including both experimental and computational biology. No particular experience is required!
 {% include section.html %}
 
 ## Postdoctoral fellows
